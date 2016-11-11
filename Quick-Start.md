@@ -3,7 +3,7 @@ Welcome to the quick start guide.  This'll help you get up and running with Open
 ## Let's Get Started
 
 #### Install and Setup Required Dependencies
-First and foremost, assure that you have the required dependencies.  This includes **PHP 5+** and a running **MySQL server**.  Download PHP 5+ [here](http://php.net/downloads.php).
+First and foremost, assure that you have the required dependencies.  This includes **PHP 5+** and a running **MySQL server**.  Download PHP 5.5+ [here](http://php.net/downloads.php).
 
 Now that you have all of the required dependencies, let's get this website up and running.
 
