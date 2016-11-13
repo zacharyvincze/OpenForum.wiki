@@ -3,7 +3,7 @@ Welcome to the quick start guide.  This'll help you get up and running with Open
 ## Let's Get Started
 
 #### Install and Setup Required Dependencies
-First and foremost, assure that you have the required dependencies.  This includes **PHP 5+** and a running **MySQL server**.  Download PHP 5.5+ [here](http://php.net/downloads.php).
+First and foremost, assure that you have the required dependencies.  This includes **PHP5.5+** and a running **MySQL server**.  Download PHP5.5+ [here](http://php.net/downloads.php).
 
 Now that you have all of the required dependencies, let's get this website up and running.
 
@@ -79,7 +79,7 @@ If you are planning on contributing to the project, you probably want to enable 
 ***
 
 #### Host the Website
-Now that everything is finished.  We can finally host our website to see if it works.  Since we already have PHP 5+ installed, we should be able to use PHP 5's built in web server.
+Now that everything is finished.  We can finally host our website to see if it works.  Since we already have PHP5+ installed, we should be able to use PHP5's built in web server.
 
 First of all, make sure you're in the document root of the website.  It is currently `public_html`.  To host the server, you could use this php command.
 ```
@@ -91,4 +91,5 @@ Now that the website is hosted.  Open a browser of you choice and enter this as 
 ```
 http://localhost:8000
 ```
+
 If everything's working fine.  Congratulations, you should see the forum up and running.
